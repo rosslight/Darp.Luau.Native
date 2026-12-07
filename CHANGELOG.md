@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.11.1+luau.0.749](https://github.com/rosslight/Darp.Luau.Native/compare/v0.11.0+luau.0.749...v0.11.1+luau.0.749) (2026-12-07)
+
+
+### Dependencies
+
+* **luau:** bump to 0.749 ([#31](https://github.com/rosslight/Darp.Luau.Native/issues/31)) ([6ac6bbd](https://github.com/rosslight/Darp.Luau.Native/commit/6ac6bbd267e64b5f877085a936233b4a18519eda))
+
 ## [0.11.0+luau.0.741](https://github.com/rosslight/Darp.Luau.Native/compare/v0.10.0+luau.0.741...v0.11.0+luau.0.741) (2026-10-09)
 
 

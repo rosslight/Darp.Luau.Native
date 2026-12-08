@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.11.2+luau.0.749](https://github.com/rosslight/Darp.Luau.Native/compare/v0.11.1+luau.0.749...v0.11.2+luau.0.749) (2026-12-08)
+
+
+### Bug Fixes
+
+* restore NuGet package publishing via OIDC ([#33](https://github.com/rosslight/Darp.Luau.Native/issues/33)) ([1f51b60](https://github.com/rosslight/Darp.Luau.Native/commit/1f51b606d986f4b0f23dc0810ca795f7258afb60))
+
 ## [0.11.1+luau.0.749](https://github.com/rosslight/Darp.Luau.Native/compare/v0.11.0+luau.0.749...v0.11.1+luau.0.749) (2026-12-07)
 
 

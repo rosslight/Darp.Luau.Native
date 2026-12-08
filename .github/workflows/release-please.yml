@@ -75,10 +75,13 @@ jobs:
               --skip-duplicate
           done
 
-      - name: Upload packages to GitHub release
-        uses: softprops/action-gh-release@v2
-        with:
-          tag_name: ${{ needs.release-please.outputs.tag_name }}
-          files: |
-            artifacts/packages/*.nupkg
-            artifacts/packages/*.snupkg
+      - name: Attach packages to GitHub release and publish it
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RELEASE_TAG: ${{ needs.release-please.outputs.tag_name }}
+        shell: bash
+        run: |
+          gh release upload "$RELEASE_TAG" artifacts/packages/*.nupkg artifacts/packages/*.snupkg --clobber \
+            --repo "$GITHUB_REPOSITORY"
+          gh release edit "$RELEASE_TAG" --draft=false \
+            --repo "$GITHUB_REPOSITORY"
